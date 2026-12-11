@@ -1,29 +1,53 @@
-# ieepa-tariff-refund-tracker
+# IEEPA tariff refunds in SEC filings
 
-Primary-source index and live `sec.gov` exhibit verifier for **2026 post-SCOTUS IEEPA tariff refund disclosures** (`$944.1M` verified across 13 U.S. public filers) joined with **115 U.S. CBP ocean Bill of Lading supplier links** (`45,003` shipments).
+**December 11, 2026** · [Download the CSV](./ieepa_observations.csv) · [Read the four-company comparison](https://desk.fastmesh.dev/ieepa/) · [One-page PDF](https://desk.fastmesh.dev/ieepa/IEEPA-four-filer-review.pdf)
 
-## Top 6 Audited SEC EDGAR IEEPA Refund Exhibits
+SharkNinja recorded a $186.1 million receivable at September 30 and collected it in October. A screen that counts both entries as separate recoveries will overstate the result by $186.1 million.
 
-| Ticker | Filer | Form & Date | Verified IEEPA Refund | Factory Payable | Customer Repay | Primary `sec.gov` Exhibit |
-|---|---|---|---:|---:|---:|---|
-| **MDLN** | Medline Inc. | 8-K · 2026-08-05 | **$332.0M** | — | $89.0M | [8-K Ex 99.1](https://www.sec.gov/Archives/edgar/data/2046386/000204638626000049/ex9912q26pressrelease.htm) |
-| **SN** | SharkNinja, Inc. | 8-K · 2026-11-04 | **$247.1M** | **$45.2M** | — | [8-K Ex 99.1](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000055/exhibit991pressreleaseofsh.htm) |
-| **ROK** | Rockwell Automation, Inc. | 8-K · 2026-11-05 | **$108.0M** | — | $85.0M | [8-K Ex 99](https://www.sec.gov/Archives/edgar/data/1024478/000102447826000045/fy2026ex99.htm) |
-| **ANF** | Abercrombie & Fitch Co. | 8-K · 2026-08-26 | **$100.0M** | — | — | [8-K Ex 99.1](https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/q22026pressrelease.htm) |
-| **YETI** | YETI Holdings, Inc. | 8-K · 2026-08-13 | **$45.6M** | — | — | [8-K Ex 99.1](https://www.sec.gov/Archives/edgar/data/1670592/000167059226000039/yeti-20260813xex991pressre.htm) |
-| **BOBS** | Bob's Discount Furniture, Inc. | 8-K · 2026-08-06 | **$45.1M** | — | — | [8-K Ex 99.1](https://www.sec.gov/Archives/edgar/data/2085187/000162828026053807/ex991-earningsreleasexq220.htm) |
+The free file contains **18 observations from four companies**. Each row has a reporting period, filing date, search phrase and SEC link. The `settles_observation` field links a later receipt to the earlier asset when the filing establishes that connection.
 
-## Quickstart
+## Read the numbers
+
+| Filer and source | Cash reported, USD millions | What to check separately |
+| --- | --- | --- |
+| [SharkNinja](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000056/sharkninja-20260930.htm) | 68.2 in Q3 and 186.1 in October, including interest | The October payment settled the September asset. The 45.2 factory accrual covers multiple partners. |
+| [Medline](https://www.sec.gov/Archives/edgar/data/2046386/000204638626000063/mdln-20260926.htm) | About 399 through September 26 | The 402 accepted included 3 still receivable. The customer repayment estimate was 78. |
+| [YETI](https://www.sec.gov/Archives/edgar/data/1670592/000167059226000044/yeti-20261003.htm) | 0.7 in Q2 and 60.4 in Q3 | At October 3, 7.9 in duties and 0.5 in interest were still receivable. |
+| [Rockwell Automation](https://www.sec.gov/Archives/edgar/data/1024478/000102447826000048/rok-20260930.htm) | 108 including interest in fiscal 2026 operating cash flow | The 85 sales reduction relates to the customer program. |
+
+**Correction to the original release.** We withdraw the $944.1 million aggregate. The older index combined approvals, earnings effects and receipts across different dates. A shipping record also cannot establish a supplier’s entitlement. We have no authority to transfer claims for these companies.
+
+## Use the sample
+
+Run with Python 3.9 or newer. The first three commands work offline and need only the standard library.
+
 ```bash
+python3 reconcile.py
+python3 reconcile.py --ticker SN --json
 python3 verify_edgar_ieepa.py
-python3 verify_edgar_ieepa.py --live --user-agent "YourOrg/1.0 (you@yourdomain.com)"
+python3 verify_edgar_ieepa.py --live --user-agent "Example Research analyst@example.com"
 ```
 
-## Full 13-Filer ($944.1M) × 115 CBP OEM BOL Audit Pack
-Built for U.S. customs/CIT § 1581(i) counsel, CBP CAPE refund brokers, OEM exporters, and distressed trade-claim desks (CSV, JSON, indexed SQLite, offline HTML counsel workbench, reconciliation templates):
+- `usd_millions` is rounded to the source precision. Use `measure` and `measured_at_or_during` together. Fiscal quarters differ by issuer.
+- `period_end` identifies the filing period. A filing can describe a later event. An empty settlement reference means this file makes no link. It says nothing about whether an amount is still open today.
+- `interest_basis` distinguishes included, excluded, interest-only, unspecified and inapplicable amounts.
+- `reconcile.py` checks internal relationships in the CSV. The optional live command checks whether the older exhibits are reachable and mention IEEPA. Neither check independently validates the economic interpretation. Replace the example identity before making live requests. Use your own identifying user agent and follow [SEC fair access guidance](https://www.sec.gov/about/developer-resources).
 
-👉 **Interactive Preview & Free 5-Row Sample CSV:** https://desk.fastmesh.dev/  
-👉 **Direct One-Time Institutional Checkout ($149):** https://desk.fastmesh.dev/go/ieepa-149
+## Historical 8-K exhibits
 
-## License
-MIT (script & public index). Operated by Prescan Engineering Tooling (Primary Filing Desk).
+These six sources remain available for reproducing the earlier screen. The script retains the legacy field name `refund_usd` for compatibility. Read it with the measure below. A zero in either legacy partner field can mean the index recorded no figure.
+
+| Filing | Filed in 2026 | USD millions | Measure in that release |
+| --- | --- | ---: | --- |
+| [MDLN](https://www.sec.gov/Archives/edgar/data/2046386/000204638626000049/ex9912q26pressrelease.htm) | Aug 5 | 332.0 | Reduction in cost of goods sold |
+| [SN](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000055/exhibit991pressreleaseofsh.htm) | Nov 4 | 247.1 | Claim described as accepted in the release |
+| [ROK](https://www.sec.gov/Archives/edgar/data/1024478/000102447826000045/fy2026ex99.htm) | Nov 5 | 108.0 | Cash flow impact including interest |
+| [ANF](https://www.sec.gov/Archives/edgar/data/1018840/000101884026000041/q22026pressrelease.htm) | Aug 26 | 100.0 | Reduction in cost of sales |
+| [YETI](https://www.sec.gov/Archives/edgar/data/1670592/000167059226000039/yeti-20260813xex991pressre.htm) | Aug 13 | 45.6 | Net benefit including interest |
+| [BOBS](https://www.sec.gov/Archives/edgar/data/2085187/000162828026053807/ex991-earningsreleasexq220.htm) | Aug 6 | 45.1 | Approved amount including interest |
+
+## Research desk
+
+[Primary Filing Desk](https://desk.fastmesh.dev/ieepa/) publishes this sample and a separate paid 13-company review with a seven-page PDF and a filterable Excel table. The older shipping-records pack is a different product.
+
+The scripts and public index in this repository are available under the [MIT license](./LICENSE). Prescan Engineering Tooling publishes this research for information only. No legal, tax or investment advice.
