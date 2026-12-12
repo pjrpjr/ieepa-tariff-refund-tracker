@@ -33,6 +33,24 @@ python3 verify_edgar_ieepa.py --live --user-agent "Example Research analyst@exam
 - `interest_basis` distinguishes included, excluded, interest-only, unspecified and inapplicable amounts.
 - `reconcile.py` checks internal relationships in the CSV. The optional live command checks whether the older exhibits are reachable and mention IEEPA. Neither check independently validates the economic interpretation. Replace the example identity before making live requests. Use your own identifying user agent and follow [SEC fair access guidance](https://www.sec.gov/about/developer-resources).
 
+## Can a filing reader tell zero from unknown?
+
+[Sixteen questions without answers](./filing_questions.jsonl) cover the four filers. The [answer key](./filing_qa.csv) contains the evidence, source links, supporting row IDs and an explanation for each result. Five questions call for abstention. One has a documented zero. The public answers make this a regression test, unsuitable for ranking models on unseen data.
+
+Feed one JSONL record at a time to a reader. Keep the answer key out of its input. Collect one prediction per line with exactly two fields. Amounts are in millions of US dollars.
+
+```jsonl
+{"id":"SN-Q2","usd_millions":0}
+{"id":"SN-Q3","usd_millions":null}
+```
+
+```bash
+python3 grade_filing_qa.py predictions.jsonl
+python3 -m unittest -v test_filing_qa
+```
+
+The scorer compares exact decimal values at the precision given. A missing row gets no credit. A null value earns credit only when the evidence is insufficient. Duplicate IDs, strings in place of amounts and non-finite numbers cause an error. It runs locally with the Python standard library. The questions and explanations were developed with AI assistance from the public observations.
+
 ## Historical 8-K exhibits
 
 These six sources remain available for reproducing the earlier screen. The script retains the legacy field name `refund_usd` for compatibility. Read it with the measure below. A zero in either legacy partner field can mean the index recorded no figure.
