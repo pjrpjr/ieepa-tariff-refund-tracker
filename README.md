@@ -66,6 +66,6 @@ These six sources remain available for reproducing the earlier screen. The scrip
 
 ## Research desk
 
-[Primary Filing Desk](https://desk.fastmesh.dev/ieepa/) publishes this sample and a separate paid 13-company review with a seven-page PDF and a filterable Excel table. The older shipping-records pack is a different product.
+[Primary Filing Desk](https://desk.fastmesh.dev/ieepa/) publishes this free four-company sample (`SN`, `MDLN`, `YETI`, `ROK`) and a separate paid **13-company edition ($149 one-time)** covering those 4 filers plus 9 additional issuers (`KRT`, `ACU`, `NEPH`, `SONO`, `APT`, `BOBS`, `ANF`, `HVT`, `MOV`) as a 7-page source-linked PDF and filterable Excel workbook — [direct checkout via Zero-Box on Creem](https://www.creem.io/product/prod_7CAWKc9yMNyYwHbSQ5TmSI). For custom multi-issuer SEC filing reconciliations or institutional licenses, email `claims@fastmesh.dev`. The older shipping-records pack is a different product.
 
 The scripts and public index in this repository are available under the [MIT license](./LICENSE). Prescan Engineering Tooling publishes this research for information only. No legal, tax or investment advice.
