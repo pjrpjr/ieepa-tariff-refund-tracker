@@ -66,6 +66,10 @@ These six sources remain available for reproducing the earlier screen. The scrip
 
 ## Research desk
 
-[Primary Filing Desk](https://desk.fastmesh.dev/ieepa/) publishes this free four-company sample (`SN`, `MDLN`, `YETI`, `ROK`) and a separate paid **13-company edition ($149 one-time)** covering those 4 filers plus 9 additional issuers (`KRT`, `ACU`, `NEPH`, `SONO`, `APT`, `BOBS`, `ANF`, `HVT`, `MOV`) as a 7-page source-linked PDF and filterable Excel workbook — [direct checkout via Zero-Box on Creem](https://www.creem.io/product/prod_7CAWKc9yMNyYwHbSQ5TmSI). For custom multi-issuer SEC filing reconciliations or institutional licenses, email `claims@fastmesh.dev`. The older shipping-records pack is a different product.
+[Primary Filing Desk](https://desk.fastmesh.dev/ieepa/) publishes this free four-company sample (`SN`, `MDLN`, `YETI`, `ROK`) plus two audited institutional editions via Zero-Box on Creem:
+- **13-Company Core Edition ($149 one-time):** the 4 sample filers plus 9 additional issuers (`KRT`, `ACU`, `NEPH`, `SONO`, `APT`, `BOBS`, `ANF`, `HVT`, `MOV`) as a 7-page SEC-linked PDF and filterable Excel workbook — [checkout on Creem](https://www.creem.io/product/prod_7CAWKc9yMNyYwHbSQ5TmSI).
+- **26-Company Institutional Bundle ($499 one-time · Dec 13, 2026 release):** all 13 Core Filers **plus 13 Nov 24–Dec 10, 2026 Retail 10-Q filings** (`GAP` $515m / $95m vendor liability, `TJX` $463m/$490m, `LULU` $219.9m, `WSM` $201.5m / $47.4m vendor reimbursement, `AEO` 27.0c secondary claim sale under ASC 470 Debt, `ASO` 14.5c secondary claim sale under Fair Value Option, `KSS`, `FIVE` + *Grazioli* class action, `VSCO`, `URBN`, `DKS`, `LOVE` + CAPE Phase III rejections, `BBW`) delivered as two PDFs (11 pages total) + a 3-tab 26-company SEC-linked Excel workbook — [checkout on Creem](https://www.creem.io/product/prod_6sB9ssJc1eSdS4CMtM8Xqm).
+
+For custom multi-issuer SEC filing reconciliations or desk licenses ($1,500–$2,500 flat fee), email `claims@fastmesh.dev`. The older shipping-records pack is a different product.
 
 The scripts and public index in this repository are available under the [MIT license](./LICENSE). Prescan Engineering Tooling publishes this research for information only. No legal, tax or investment advice.
