@@ -1,6 +1,21 @@
 # IEEPA tariff refunds in SEC filings
 
-**December 11, 2026** · [Download the CSV](./ieepa_observations.csv) · [Read the four-company comparison](https://desk.fastmesh.dev/ieepa/) · [One-page PDF](https://desk.fastmesh.dev/ieepa/IEEPA-four-filer-review.pdf)
+**Updated December 14, 2026** · [Download the CSV](./ieepa_observations.csv) · [Full 36-Filer Institutional Desk](https://desk.fastmesh.dev/ieepa/) · [One-page Sample PDF](https://desk.fastmesh.dev/ieepa/IEEPA-four-filer-review.pdf)
+
+> **Dec 14, 2026 Update — The 12.0c → 86.9c Secondary IEEPA Claim-Sale Curve (7 Audited SEC 10-Qs):**
+> We audited 36 public SEC filers (`>$4.0B` tracked through Dec 14, 2026) and documented the full chronological clearing curve for secondary IEEPA tariff refund claim sales — plus active Dec 2026 CBP-suspended/open claims (**G-III `$9.8m` CBP audit suspension**, **Oxford `$3.0m` unfiled**, **American Outdoor `$2.5m` open AR**, **Lovesac CAPE Phase III rejections**) and `$360m+` in disclosed vendor/customer pass-through liabilities (**Gap `$95.0m`**, **Rockwell `$85.0m`**, **Medline `$78.0m`**, **Williams-Sonoma `$47.4m`**, **SharkNinja `$45.2m`**, **J.Jill `$4.2m`**, **UEIC `$3.1m`**, **Duluth `$2.0m/$5.5m`**).
+>
+> | Filer & SEC 10-Q | Timing | Clearing Price | Buyer MOIC & GAAP P&L Distortion |
+> | --- | --- | --- | --- |
+> | [Designer Brands (DBI)](https://www.sec.gov/Archives/edgar/data/1319947/000131994726000057/dsw-20261031.htm) (Dec 8, Note 10) | Pre-SCOTUS | **12.0c** (`$2.2m / $18.3m`) | **8.32x** (`+$16.1m` in Interest Exp.; gross `$35.5m` lifted COGS) |
+> | [Academy Sports (ASO)](https://www.sec.gov/Archives/edgar/data/1817358/000181735826000162/aso-20261031.htm) (Dec 8, Note 10) | Pre-SCOTUS (2025) | **14.5c** (`$10.5m / $72.2m`) | **6.88x** (ASC 470 FVO; `+180 bps` YTD GM in COGS; `$61.8m` in Other Exp.) |
+> | [American Eagle (AEO)](https://www.sec.gov/Archives/edgar/data/919012/000119312526488505/aeo-20261031.htm) (Dec 4) | Pre-SCOTUS | **27.0c** (`$18.6m / $68.9m`) | **3.85x** (ASC 470 Debt; `$71.6m` remitted; `$53.1m` accretion in Interest Exp.) |
+> | [Children's Place (PLCE)](https://www.sec.gov/Archives/edgar/data/1041859/000162828026061861/plce-20260801.htm) (Sep 14, Note 6) | Mar 31, 2026 (Post-CIT) | **67.2c** (`$25.7m / $38.2m`) | **1.49x** (`~300%+` IRR; named buyer **Alnus Investors, LLC**; ASC 470 Debt) |
+> | [Xerox Holdings (XRX)](https://www.sec.gov/Archives/edgar/data/1770450/000177045026000051/xrx-20260930.htm) (Nov 5, p. 32) | Q2 2026 (Post-CAPE) | **76.2c** (`~$80m / $105m`) | **1.31x** (`+510 bps` 9M GM; `$17m` restr. cash & `$81m` financing liab. clearing) |
+> | [Universal Electronics (UEIC)](https://www.sec.gov/Archives/edgar/data/101984/000010198426000141/ueic-20260930.htm) (Nov 5, Note 8) | Jun 9, 2026 (Post-CAPE) | **84.4c** (`~$7.6m / $9.0m`) | **1.18x** (ASC 470 Debt + separate `$3.9m` ASC 606 customer liab., `$3.1m` open) |
+> | [Funko (FNKO)](https://www.sec.gov/Archives/edgar/data/1704711/000170471126000052/fnko-20260930.htm) (Nov 5, Note 2) | Q2 2026 (Post-CAPE) | **86.9c** (`$19.2m / $22.1m`) | **1.15x** (Participatory sale; `$17.4m` remitted by Sep 30, `$4.7m` open) |
+>
+> Full 36-company institutional workbook (4 tabs, clickable `sec.gov` links + 3 audited PDFs): **[36-Company Institutional Bundle ($499 on Creem)](https://www.creem.io/product/prod_6sB9ssJc1eSdS4CMtM8Xqm)** · **[13-Company Core Edition ($149 on Creem)](https://www.creem.io/product/prod_7CAWKc9yMNyYwHbSQ5TmSI)** · Custom ticker screens: `claims@fastmesh.dev`.
 
 SharkNinja recorded a $186.1 million receivable at September 30 and collected it in October. A screen that counts both entries as separate recoveries will overstate the result by $186.1 million.
 
